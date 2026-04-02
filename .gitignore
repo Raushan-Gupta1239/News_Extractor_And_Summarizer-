@@ -1,0 +1,27 @@
+# 🔐 Environment variables (VERY IMPORTANT)
+.env
+
+# 🐍 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 📦 Virtual environments
+.venv/
+venv/
+env/
+
+# 🧠 VS Code / IDE
+.vscode/
+.idea/
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 📊 Optional: ignore raw data (if large or sensitive)
+backend/raw_data/
+
+# 📝 Logs (if created later)
+*.log
